@@ -1,0 +1,14 @@
+<config>
+    <!-- Login-Server listen IP and Port-->
+    <listener ip="127.0.0.1" port="7171"/>
+
+    <!-- Game-Server IP, Port and Name for the CharacterList -->
+    <server ip="127.0.0.1" port="7172" world="TVP"/>
+ 
+    <!-- Database Connection -->
+    <database ip="127.0.0.1" user="root" pass="tibia" db="tvp"/>
+
+    <!-- BruteForce Protections (in minutes) -->
+	<!-- AttemptThreshold: account login parse delay, anything lower is disconnected - (in milliseconds) -->
+    <security attemptsToLock="10" attemptsToBan="30" lockDuration="5" banDuration="10" attemptThreshold="200"/>
+</config>
